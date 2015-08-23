@@ -3,8 +3,10 @@ This page is meant to provide a complete list of dependencies you will need in o
 
 # Dependencies
 ## Building Java Codes
-- sudo apt-get install openjdk-7-jdk
+    sudo apt-get install openjdk-7-jdk
 
 ## Building Documents
-- sudo apt-get install texlive-latex-base
-- sudo apt-get install texlive-xetex
+    sudo apt-get install texlive-latex-base
+    sudo apt-get install texlive-latex-extra
+    sudo apt-get install texlive-xetex
+    sudo apt-get install python-pygments
